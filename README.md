@@ -1,4 +1,4 @@
-```markdown
+
 # E-commerce Data Analysis Project
 
 This project showcases fundamental data analysis and reporting skills using a simulated e-commerce dataset. It aims to extract key business insights through SQL queries and Python visualizations.
